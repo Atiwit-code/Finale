@@ -1,2 +1,2 @@
-# Finale
-Finale(aRG purpose)
+# Final transmission incoming.
+Final transmission incoming.
